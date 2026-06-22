@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #ffd1dc, #ffe6f0, #fff5f8);
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  min-height: 430px;
+  background: white;
+  border-radius: 30px;
+  padding: 35px 25px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(255, 82, 130, 0.25);
+  position: relative;
+  animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.main-icon {
+  width: 70px;
+  height: 70px;
+  color: #ff4f8b;
+  fill: #ff4f8b;
+  margin-bottom: 15px;
+}
+
+h1 {
+  color: #ff2f75;
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+h2 {
+  color: #ff4f8b;
+  font-size: 22px;
+}
+
+p {
+  color: #777;
+  font-size: 16px;
+}
+
+.yes-btn {
+  margin-top: 25px;
+  background: linear-gradient(135deg, #ff4f8b, #ff2f75);
+  color: white;
+  border: none;
+  padding: 14px 35px;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(255, 47, 117, 0.3);
+}
+
+.yes-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.no-btn {
+  position: fixed;
+  background: #fff;
+  color: #ff2f75;
+  border: 2px solid #ff2f75;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+input[type="date"] {
+  margin-top: 30px;
+  padding: 14px;
+  width: 100%;
+  border-radius: 18px;
+  border: 2px solid #ffc1d6;
+  font-size: 18px;
+  color: #ff2f75;
+  outline: none;
+}
+
+.options {
+  display: grid;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.option {
+  padding: 15px;
+  border-radius: 18px;
+  border: 2px solid #ffc1d6;
+  background: #fff7fa;
+  color: #ff2f75;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.option.active,
+.food.active {
+  background: #ff4f8b;
+  color: white;
+  border-color: #ff4f8b;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.food {
+  height: 115px;
+  border-radius: 22px;
+  border: 2px solid #ffc1d6;
+  background: #fff7fa;
+  color: #ff2f75;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+.food svg {
+  width: 32px;
+  height: 32px;
+}
+
+.final-card p {
+  font-size: 18px;
+  color: #555;
+}
+
+.hearts {
+  position: absolute;
+  top: 25px;
+  font-size: 30px;
+  color: #ff4f8b;
+  animation: float 2s infinite alternate;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(15px);
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    min-height: 400px;
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .no-btn {
+    padding: 10px 22px;
+  }
+}
